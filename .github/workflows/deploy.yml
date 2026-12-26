@@ -40,7 +40,7 @@ jobs:
           path: '.'
 
   deploy:
-    if: github.ref == 'refs/heads/__DEFAULT_BRANCH__'
+    if: github.ref == 'refs/heads/main'
     needs: build
     environment:
       name: github-pages
