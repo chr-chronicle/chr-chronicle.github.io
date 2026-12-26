@@ -5,7 +5,7 @@ name: Deploy static site to GitHub Pages
 
 on:
   push:
-    branches: [__DEFAULT_BRANCH__]
+    branches: [main]
   workflow_dispatch:
 
 # Least-privilege permissions required to deploy to Pages.
