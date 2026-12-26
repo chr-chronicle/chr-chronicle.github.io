@@ -4,11 +4,6 @@
   --ok: #3fb950; --err: #f85149;
   --radius: 12px;
 }
-:root[data-theme="light"] {
-  --bg: #ffffff; --panel: #f6f8fa; --border: #d0d7de;
-  --fg: #1f2328; --muted: #59636e; --accent: #0969da;
-  --ok: #1a7f37; --err: #cf222e;
-}
 * { box-sizing: border-box; }
 html { -webkit-text-size-adjust: 100%; }
 body {
