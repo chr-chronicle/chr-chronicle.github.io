@@ -1,7 +1,103 @@
 <h1>Quick Start</h1>
 
-<p>TODO: installation</p>
-<p>TODO: create a "CHR" file - called "chart" - in a dedicated folder</p>
+<p>
+Welcome to Chronicle! Chronicle is meant to record a subject's life on a
+timeline, whether that subject is an individual (like you), an upcoming event,
+a historical event, or a figure. In this document, we’re going to guide you on
+how to use Chronicle to do just that.
+</p>
+
+<p>
+The quick start focuses on private use as a digital journal, but it shares the
+same basis with other usages (such as historical event tracking), so we
+recommend you read this guide before jumping in. <b>For personal use, the quick
+start alone should be enough to use Chronicle to the fullest</b>; you can find
+additional details in other documents when needed.
+</p>
+
+<h2>Intstallation</h2>
+
+<p>
+Installing Chronicle is straightforward: <a href="../download.html" target="_blank">download</a> 
+the package for your operating system, then run it.
+</p>
+
+<section class="card">
+    <div class="tabs" role="tablist" aria-label="Demo tabs">
+        <button class="tab" role="tab" aria-selected="true" id="tab-windows" aria-controls="panel-windows">Windows</button>
+        <button class="tab" role="tab" aria-selected="false" id="tab-linux" aria-controls="panel-linux">Linux (Debian/Ubuntu)</button>
+    </div>
+    <div class="tabpanel" role="tabpanel" id="panel-windows" aria-labelledby="tab-windows">
+        Run the downloaded executable. You may need adminitrative privilege.
+    </div>
+    <div class="tabpanel" role="tabpanel" id="panel-linux" aria-labelledby="tab-linux" hidden>
+        After downloading the <code>.deb</code> package, run this command on the terminal to install it.<br>
+        <code>$ sudo dpkg -i &lsaquo;downloaded_package&rsaquo;</code>
+    </div>
+</section>
+
+<h2>Create your First Chart</h2>
+
+<p>
+In Chronicle, a <b>chart</b> represents a timeline of the <b>subject</b> (such
+as you). It organizes <b>events</b> by category, each with its own <b>notes</b>
+and optional attachments. There are special kinds of notes called <b>daily
+notes</b> and the <b>cover note</b>; we’ll get to them later.
+</p>
+
+<p>
+To create a chart, open Chronicle and click "File" → "New", and enter a few
+details in the next window.
+</p>
+
+<img src="figures/quickstart-new_chart_setting.png">
+
+<ul>
+    <li><b>Name</b>: The name of the subject (with optional congenital sex).
+    <li><b>Start Date</b>: The start date of the subject. If the subject is a human, it'll be their birthday.
+    <li><b>End Date</b>: The end date of the subject. If the subject is a human, it'll be their date of death.
+    <li><b>Password</b>: The chart password.
+</ul>
+
+<p>
+All fields should pass validation. If the small messages below the entries turn
+green, you are good to go.
+</p>
+
+<p>
+For security, the password field is mandatory by default. Chronicle accepts
+only non-weak passwords according to a <a href="https://github.com/wagslane/go-password-validator" target="_blank">password validation extension</a>. 
+For reference, an "insufficient password" takes roughly a month to crack on a
+desktop, and a "strong password" takes more than a month on the cloud. You can
+also leave a plain-text password hint by clicking the 3-dot button on the side.
+See <a href="./password.html">here</a> for more information.
+</p>
+
+<p>
+Now, technically, the chart creation is done. <b>But,</b> we strongly recommend
+that you save your chart in a dedicated folder before you start. There are
+multiple reasons for this:
+</p>
+
+<ul>
+    <li>Chronicle is still unstable, so your unsaved chart can be lost at any moment.
+    <li>For organizational purposes, Chronicle accepts attachments from your computer
+<b>only if</b> they are under the same folder as your chart. This means you can’t add
+local attachments until you save the chart.
+</ul>
+
+<p>
+Below is an example of chart folder organization. <code>chart.chr</code> is the
+Chronicle chart file, and the rest of them are the files that <b>can be</b> (but
+not yet) local attachments.
+</p>
+
+<img src="figures/quickstart-folder_org.png" width="100%">
+
+<h2>Basic Layout</h2>
+
+<img src="figures/layout-example.png" width="100%">
+
 <p>TODO: default layout introduction</p>
 <p>TODO: create events ("Create Event button")</p>
 <p>TODO: write daily or cover note</p>

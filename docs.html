@@ -66,13 +66,61 @@
             frame.onload = function() {
                 const style = document.createElement("style");
                 style.innerHTML = `
+                a { color: #2f81f7; }
+
                 body {
                   margin: 0; color: #ffffff;
                   font: 16px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", system-ui, sans-serif;
                   transition: background 0.2s ease, color 0.2s ease;
                 }
+
+                code {
+                  font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 0.9em;
+                  background: color-mix(in srgb, var(--accent) 12%, transparent);
+                  padding: 0.1em 0.4em; border-radius: 6px;
+                }
+
+                .card {
+                  border: 1px solid #30363d;
+                  border-radius: 12px; padding: 1.25rem 1.4rem; margin: 1rem 0;
+                }
+                .card h2 { margin: 0 0 0.25rem; font-size: 1.2rem; }
+
+                .tabs { display: flex; gap: 0.3rem; border-bottom: 1px solid var(--border); margin-bottom: 0.75rem; }
+                .tab {
+                  border: none; background: none; color: var(--muted); font: inherit; font-weight: 600;
+                  padding: 0.5rem 0.8rem; cursor: pointer; border-bottom: 2px solid transparent; margin-bottom: -1px;
+                }
+                .tab[aria-selected="true"] { color: var(--fg); border-bottom-color: var(--accent); }
+                .tabpanel { color: var(--muted); }
                 `
                 frame.contentWindow.document.head.appendChild(style);
+
+                const script = document.createElement("script");
+                script.innerHTML = `
+                const tablist = document.querySelector('[role="tablist"]');
+                if (tablist) {
+                  const tabs = [...tablist.querySelectorAll('[role="tab"]')];
+                  const select = (tab) => {
+                    for (const t of tabs) {
+                      const on = t === tab;
+                      t.setAttribute("aria-selected", String(on));
+                      const panel = document.getElementById(t.getAttribute("aria-controls"));
+                      if (panel) panel.hidden = !on;
+                    }
+                  };
+                  tabs.forEach((tab, i) => {
+                    tab.addEventListener("click", () => select(tab));
+                    tab.addEventListener("keydown", (e) => {
+                      if (e.key !== "ArrowRight" && e.key !== "ArrowLeft") return;
+                      const next = tabs[(i + (e.key === "ArrowRight" ? 1 : tabs.length - 1)) % tabs.length];
+                      next.focus(); select(next);
+                    });
+                  });
+                }
+                `
+                frame.contentWindow.document.head.appendChild(script);
+
                 frame.style.height = frame.contentWindow.document.body.scrollHeight + 'px';
             }
         </script>
