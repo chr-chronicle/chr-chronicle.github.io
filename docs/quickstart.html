@@ -36,7 +36,7 @@ the package for your operating system, then run it.
     </div>
 </section>
 
-<h2>Create your First Chart</h2>
+<h2>Creating your First Chart</h2>
 
 <p>
 In Chronicle, a <b>chart</b> represents a timeline of the <b>subject</b> (such
@@ -50,7 +50,7 @@ To create a chart, open Chronicle and click "File" → "New", and enter a few
 details in the next window.
 </p>
 
-<img src="figures/quickstart-new_chart_setting.png">
+<img src="figures/quickstart-new_chart_setting.png" width="100%">
 
 <ul>
     <li><b>Name</b>: The name of the subject (with optional congenital sex).
@@ -96,10 +96,86 @@ not yet) local attachments.
 
 <h2>Basic Layout</h2>
 
-<img src="figures/layout-example.png" width="100%">
+<img src="figures/quickstart-layout_example.png" width="100%">
 
-<p>TODO: default layout introduction</p>
-<p>TODO: create events ("Create Event button")</p>
+<p>
+The figure above illustrates the basic layout you see when you open any chart.
+Below are brief explanations of each numbered item.
+</p>
+
+<ol>
+    <li><b>Event Category</b>: The category of events. The first column
+        (<code>🖊︎</code>) is dedicated to "daily notes".
+    <li><b>Event Lane</b>: Strip of the category. Lanes are automatically
+        created to display events without overlap. You can select an event by
+        clicking it in the lane. 
+    <li><b>Time Scale</b>: The time range shown on the screen. The scale can be
+        zoomed by clicking <code>🔍</code> at the top. 
+    <li><b>Time Indicator</b>: The time at the center.  Hovering the mouse
+        cursor on top shows a more detailed time.
+    <li><b>Event View</b>: The details of the selected event. You can update
+        the event details (<code>⚙︎</code>), write notes (<code>🖊︎</code>), and
+        add attachments (<code>📎 Attach</code>). 
+</ol>
+
+<h2>Creating your First Event</h2>
+
+<img src="figures/quickstart-create_event.png" width="100%">
+
+<p>
+Creating an event is straightforward. Just click "<code>+ Create Event</code>"
+at the top. Below are the details that you should enter on the next screen.
+</p>
+
+<ul>
+    <li><b>Title</b>: The title and (optional) subtitle of the event.
+    <li><b>Category</b>: The event category. Choose a category in the menu, or
+        create one by clicking <code>🖊︎</code>.
+    <li><b>Start Date</b>: The start date of the event.
+    <li><b>End Date</b>: The end date of the event.
+</ul>
+
+<p>
+Editing notes are the same for normal events and daily/cover notes. We'll
+shortly cover how in the below.
+</p>
+
+<h2>Creating your First Daily and Cover Note</h2>
+
+<p>
+Creating a daily note is even simpler. Just click "<code>🖊︎ Today’s Daily
+Note</code>" at the top, and it’ll automatically create it. Creating a
+cover note is also simple. Click "Edit" → "Cover Note" to create one.
+</p>
+
+<div style="display:flex;">
+    <table style="text-align:center;">
+        <tr>
+            <td><img src="figures/quickstart-create_dn.png" width=100%></td>
+            <td><img src="figures/quickstart-create_cn.png" width=100%></td>
+        </tr>
+        <tr>
+            <td>Creating daily notes</td>
+            <td>Creating cover note</td>
+        </tr>
+    </table>
+</div>
+
+<p>
+Comments on daily notes: By design, daily notes are meant to be created for
+today, since writing them retrospectively doesn't make much sense (think about
+writing a journal entry a week later). If you need to create a past daily note
+for some reason, you could manually create one by dragging the daily note lane.
+</p>
+
+<p>
+Comments on the cover note: The cover note is mostly for non-private use (such
+as history tracking), but if you prefer, private use can also take advantage of
+the cover note (such as journaling running thoughts). Also, if you want, you
+can set your cover note to show up on startup. See <a href="./chart.html">here</a>
+for more details.
+</p>
+
 <p>TODO: write daily or cover note</p>
 <p>TODO: write note (brief markdown demo)</p>
 <p>TODO: add attachment from local machine - only under this folder</p>
