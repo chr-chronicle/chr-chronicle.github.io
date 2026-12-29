@@ -1,12 +1,77 @@
 <h1>Chart</h1>
 
-<p>TODO: concept of chart</p>
+<p>
+A <b>chart</b> is a central concept of Chronicle. It represents the subject's
+timeline, including all its events and notes. A <b>chart subject</b> can be a <i>person</i>
+(either deceased, alive, third-person, or you) or a non-person entity called an
+<i>episode</i> (such as upcoming events or history). The subject can be time-bounded
+with start and end dates, but events can be created outside the subject's time.
+</p>
 
-<h2>Creating Chart</h2>
+<h2>Basic Settings</h2>
 
-<p>TODO: basic information for charts ("Password Lock" link)</p>
-<p>TODO: advanced information for charts</p>
+<img src="figures/chart-basic_settings.png" width="100%">
 
-<h2>Updating Chart</h2>
+<p>
+Basic chart settings are the minimum required information for a Chronicle
+chart. You should enter them when creating a chart, but you may also update
+them after creation through "File" → "Chart Settings". Below are the fields
+that you should fill in.
+</p>
 
-<p>TODO: post-creation setting modification</p>
+<ul>
+    <li><b>Type</b>: The subject type, either a person or an episode (non-person).
+    <li><b>Name</b>: The name of the subject with optional congenital sex. We
+        recommend adding at least the first name. Identified genders may go to
+        a chart event because they can change over time.
+    <li><b>Start Date</b>: The start date of the subject. If the subject is a
+        human, it'll be their birthday. If you're unsure, you could check
+        "unfinished."
+    <li><b>End Date</b>: The end date of the subject. If the subject is a
+        human, it'll be their date of death. If the subject is still alive or
+        ongoing, you could check "unfinished."
+    <li><b>Password</b>: The chart password. Click <code>•••</code> to set a
+        password hint and passphrase, or disable the password altogether. See
+        <a href="./password.html">here</a> for details.
+</ul>
+
+<h2>Advanced Settings</h2>
+
+<img src="figures/chart-adv_settings.png" width="100%">
+
+<p>
+Advanced chart settings are optional details for a chart. The advanced dialog
+can be loaded with "Advanced" at the bottom right and returned to with "Basic"
+at the same location. In addition to the basic information, the following
+additional details can be entered in the advanced settings.
+</p>
+
+<ul>
+    <li><b>Times (hour/minute/second) of Start/End Dates</b>: By default, the
+        times of start/end dates are the earliest/latest of the specified
+        details. For example, "2006-01-03 12h" without minutes and seconds is
+        equivalent to "2006-01-03 12:00:00 - 0.1 ns" for a start date and
+        "2006-01-03 12:59:59 + 0.1 ns" for an end date.
+    <li><b>Timezones of Start/End Dates</b>: By default, the timezones are
+        considered "unspecified."
+    <li><b>Chart Options</b>:
+    <ul>
+        <li><b>"Include timezone information on creating events and annexs"</b>: 
+            When creating an event or a note, automatically attach timezone
+            information. This will keep events and notes at the exact time
+            regardless of the reader's Chronicle setting, but it'll cause
+            events and notes to shift temporarily depending on it. If you're
+            unsure, don't check this option.
+        <li><b>"Disable daily notes"</b>: Disable the daily note column. Note
+            that existing daily notes are not removed even if the column is
+            disabled.
+        <li><b>"Show chart overview on startup"</b>: On startup, the chart view
+            will be adjusted to fit all events, and the event view will display
+            the cover note. If it's unset, the chart/event view will display
+            the last working state.
+        <li><b>"Write-protected (=read-only)"</b>: Don't allow chart edits
+            (such as updating events). This is mainly to prevent accidental
+            edits on public charts (e.g., a chart of upcoming events) and to
+            provide a cleaner appearance.
+    </ul>
+</ul>
