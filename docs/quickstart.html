@@ -3,7 +3,7 @@
 <p>
 Welcome to Chronicle! Chronicle is meant to record a subject's life on a
 timeline, whether that subject is an individual (like you), an upcoming event,
-a historical event, or a figure. In this document, we’re going to guide you on
+or a historical event or figure. In this document, we’re going to guide you on
 how to use Chronicle to do just that.
 </p>
 
@@ -11,15 +11,15 @@ how to use Chronicle to do just that.
 The quick start focuses on private use as a digital journal, but it shares the
 same basis with other usages (such as historical event tracking), so we
 recommend you read this guide before jumping in. <b>For personal use, the quick
-start alone should be enough to use Chronicle to the fullest</b>; you can find
+start alone should be enough to use Chronicle properly</b>; you can find
 additional details in other documents when needed.
 </p>
 
 <h2>Intstallation</h2>
 
 <p>
-Installing Chronicle is straightforward: <a href="../download.html" target="_blank">download</a> 
-the package for your operating system, then run it.
+<a href="../download.html" target="_blank">Download</a> the package for your
+operating system, then run it.
 </p>
 
 <section class="card">
@@ -66,10 +66,10 @@ green, you are good to go.
 
 <p>
 For security, the password field is mandatory by default. Chronicle accepts
-only non-weak passwords according to a <a href="https://github.com/wagslane/go-password-validator" target="_blank">password validation extension</a>. 
+only non-weak passwords according to the <a href="https://github.com/wagslane/go-password-validator" target="_blank">password validation extension</a>. 
 For reference, an "insufficient password" takes roughly a month to crack on a
 desktop, and a "strong password" takes more than a month on the cloud. You can
-also leave a plain-text password hint by clicking the 3-dot button on the side.
+also leave a plain-text password hint by clicking <code>•••</code> on the side.
 See <a href="./password.html">here</a> for more information.
 </p>
 
@@ -88,8 +88,8 @@ local attachments until you save the chart.
 
 <p>
 Below is an example of chart folder organization. <code>chart.chr</code> is the
-Chronicle chart file, and the rest of them are the files that <b>can be</b> (but
-not yet) local attachments.
+Chronicle chart file, and the rest of them are the files that can be (but not
+yet) local attachments.
 </p>
 
 <img src="figures/quickstart-folder_org.png" width="100%">
@@ -118,6 +118,11 @@ Below are brief explanations of each numbered item.
         add attachments (<code>📎 Attach</code>). 
 </ol>
 
+<p>
+For further explanation, we call 1 to 4 (the event categories, event lanes, the time
+scale, and the time indicator) collectively the "chart view."
+</p>
+
 <h2>Creating your First Event</h2>
 
 <img src="figures/quickstart-create_event.png" width="100%">
@@ -137,14 +142,14 @@ at the top. Below are the details that you should enter on the next screen.
 
 <p>
 Editing notes are the same for normal events and daily/cover notes. We'll
-shortly cover how in the below.
+shortly cover it in the below.
 </p>
 
 <h2>Creating your First Daily and Cover Note</h2>
 
 <p>
 Creating a daily note is even simpler. Just click "<code>🖊︎ Today’s Daily
-Note</code>" at the top, and it’ll automatically create it. Creating a
+Note</code>" at the top, and it’ll automatically create one. Creating a
 cover note is also simple. Click "Edit" → "Cover Note" to create one.
 </p>
 
@@ -155,8 +160,8 @@ cover note is also simple. Click "Edit" → "Cover Note" to create one.
             <td><img src="figures/quickstart-create_cn.png" width=100%></td>
         </tr>
         <tr>
-            <td>Creating daily notes</td>
-            <td>Creating cover note</td>
+            <td><small>Creating daily notes</small></td>
+            <td><small>Creating cover note</small></td>
         </tr>
     </table>
 </div>
@@ -188,9 +193,9 @@ for more details.
             <td><img src="figures/quickstart-new_note.png" width=100%></td>
         </tr>
         <tr>
-            <td>Editing note</td>
-            <td>Committing note</td>
-            <td>Creating new note</td>
+            <td><small>Editing note</small></td>
+            <td><small>Committing note</small></td>
+            <td><small>Creating new note</small></td>
         </tr>
     </table>
 </div>
@@ -199,18 +204,73 @@ for more details.
 Once you have created an event or daily/cover note, you can click
 <code>🖊︎</code> in the event view to edit the note in Markdown format. You can
 also create a new note by clicking <code>+</code> on the side. Committing
-note changes can be done by clicking <code>✓</code>, or just by unselecting the
-event (click an empty area of any event lane).
+changes can be done by clicking <code>✓</code>, or just by unselecting the
+event (click an empty lane area or select another event).
 </p>
 
 <h2>Adding Attachments</h2>
 
-<p>TODO: add attachment from local machine - only under this folder</p>
+<div style="display:flex;">
+    <table style="text-align:center;">
+        <tr>
+            <td><img src="figures/quickstart-local_attach_menu.png" width=100%></td>
+            <td><img src="figures/quickstart-local_attach_select.png" width=100%></td>
+            <td><img src="figures/quickstart-local_attach_result.png" width=100%></td>
+        </tr>
+        <tr>
+            <td><small>Attachment menu</small></td>
+            <td><small>Selecting local attachment</small></td>
+            <td><small>Attached photo</small></td>
+        </tr>
+    </table>
+</div>
+
+<p>
+You can add multiple attachments to a note by clicking <code>📎 Attach</code>.
+The figures above show how to attach a photo from your computer. <b>Again, the
+attachments should reside under the same folder as your chart</b>; save the
+chart to a dedicated folder before attaching anything.
+</p>
+
+<p>
+Other than local ones, some attachments can be web-linked or embedded in the
+chart. See <a href="./notes.html">here</a> for details.
+</p>
 
 <h2>Browing the Timeline</h2>
 
-<p>TODO: browsing (scroll, zoom, jump)</p>
+<p>
+Since your events are neatly stacked in the chart view, you can browse them on
+the timeline. Below are some essential actions to navigate through your
+timeline.
+</p>
+
+<ul>
+    <li>Scroll up and down to move the time scale.
+    <li>Click <code>🔍</code> at the top to zoom in/out on the time scale.
+    <li>Alternatively, you could also scroll up/down while holding <code>Ctrl</code> to zoom in/out.
+    <li>Yet alternatively, you could drag on the time scale to zoom in on a time range.
+    <li>Double-click the time indicator to jump to a desired time.
+</ul>
 
 <h2>Saving, Backing up, and Sharing the Chart</h2>
 
-<p>TODO: save chart</p>
+<p>
+Saving the chart can be done by clicking "File" → "Save", or pressing <code>Ctrl+S</code>.
+Don't forget to save your chart regularly; otherwise, Chronicle can abruptly
+crash and lose all your unsaved data.
+</p>
+
+<p>
+You can back up or share your chart by copying it to a safe place, such as a
+USB stick or your trusted cloud provider. <b>Note that the attachments in your
+chart folder are <u>not</u> shared unless you send them together.</b>
+</p>
+
+<br>
+
+<p>
+That should be enough for your private journal. Be an archaeologist of your
+past today, and start journaling your days. Your future self will greatly
+appreciate it.
+</p>
