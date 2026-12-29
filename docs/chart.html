@@ -50,28 +50,35 @@ additional details can be entered in the advanced settings.
     <li><b>Times (hour/minute/second) of Start/End Dates</b>: By default, the
         times of start/end dates are the earliest/latest of the specified
         details. For example, "2006-01-03 12h" without minutes and seconds is
-        equivalent to "2006-01-03 12:00:00 - 0.1 ns" for a start date and
-        "2006-01-03 12:59:59 + 0.1 ns" for an end date.
+        equivalent to "2006-01-03 12:00:00 -1ns" and
+        "2006-01-03 12:59:59 +1 ns" for start/end dates.
     <li><b>Timezones of Start/End Dates</b>: By default, the timezones are
-        considered "unspecified."
+        considered "unspecified." Unspecified timezones are determined by the
+        display timezone of the reader's Chronicle (which, in turn, is the
+        system local timezone by default).
     <li><b>Chart Options</b>:
     <ul>
         <li><b>"Include timezone information on creating events and annexs"</b>: 
             When creating an event or a note, automatically attach timezone
             information. This will keep events and notes at the exact time
-            regardless of the reader's Chronicle setting, but it'll cause
-            events and notes to shift temporarily depending on it. If you're
-            unsure, don't check this option.
+            regardless of the reader's display timezone, but it'll cause
+            events and notes to shift depending on it. If you're unsure, don't
+            check this option.
         <li><b>"Disable daily notes"</b>: Disable the daily note column. Note
-            that existing daily notes are not removed even if the column is
-            disabled.
+            that existing daily notes are <b>not</b> removed even if the column
+            is disabled.
         <li><b>"Show chart overview on startup"</b>: On startup, the chart view
-            will be adjusted to fit all events, and the event view will display
-            the cover note. If it's unset, the chart/event view will display
-            the last working state.
-        <li><b>"Write-protected (=read-only)"</b>: Don't allow chart edits
-            (such as updating events). This is mainly to prevent accidental
-            edits on public charts (e.g., a chart of upcoming events) and to
-            provide a cleaner appearance.
+            is adjusted to fit all events, and the event view displays
+            the cover note. If it's unset, the views will display the last
+            working state.
+        <li><b>"Write-protected (=read-only)"</b>: Don't allow chart edits.
+            This is mainly to prevent accidental edits on public charts (e.g.,
+            a chart of upcoming events) and to provide a cleaner appearance.
+            This is equivalent to the write-protection tab of VHS video tapes.
     </ul>
 </ul>
+
+<p>
+The entered information is preserved when you toggle between "Basic" and
+"Advanced".
+</p>
