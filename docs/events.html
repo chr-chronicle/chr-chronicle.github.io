@@ -61,22 +61,22 @@ Below are the fields that you should provide.
 Note that negative years count BC (Before Christ) in the <a href="https://en.wikipedia.org/wiki/Astronomical_year_numbering" target="_blank">astronomical year
 numbering</a> scheme, where "BC n" corresponds to "Year -(n-1)".
 For example, "BC 1" is "Year 0". The years between -32766 and 32767 are fully
-supported; outside this range, the current Chronical may exhibit some dysfunctions.
+supported; outside this range, the current Chronicle may exhibit some dysfunctions.
 </p>
 
 <h2>Advanced Event Settings</h2>
 
 <p>
-Advanced event settings are optional details for events. Like a chart, advanced
-and basic settings can be toggled by clicking "Advanced" and "Basic" at the
+Advanced settings are optional details for events. Like a chart, advanced
+and basic settings can be toggled between by clicking "Advanced" and "Basic" at the
 bottom right. Below are the settings that you can tune.
 </p>
 
 <img src="figures/events-adv_settings.png" width=100%>
 
 <ul>
-    <li><b>Times (hour/minute/second) of Start/End Dates</b>: The same rule as
-        the chart start/end times also applies here. See the <a href="./chart.html">Advanced Chart Settings</a>
+    <li><b>Times (hour/minute/second) of Start/End Dates</b>: The same rule for 
+        chart start/end times also applies here. See the <a href="./chart.html">Advanced Chart Settings</a>
         section for details.
     <li><b>Event Options</b>:
     <ul>
@@ -118,11 +118,37 @@ the popup menu.
 
 <h2>Creating, Updating, and Removing Categories</h2>
 
-<p>TODO: "+" button</p>
-<p>TODO: event creation + new category name entry</p>
-<p>TODO: renaming (double click, "Settings")</p>
-<p>TODO: reordering</p>
-<p>TODO: changing color</p>
-<p>TODO: removing</p>
+<div style="display:flex;">
+    <table style="text-align:center;">
+        <tr>
+            <td><img src="figures/events-category_creation_thru_plus.png" width=100%></td>
+            <td><img src="figures/events-category_renaming.png" width=100%></td>
+        </tr>
+        <tr>
+            <td><small>Creating category with <code>+</code></small></td>
+            <td><small>Renaming category</small></td>
+        </tr>
+    </table>
+</div>
 
-<h2>Category Settings</h2>
+<p>
+Event categories are either automatically created with new events (entered in
+<code>🖊︎</code>) or manually created by clicking <code>+</code> next to
+category names. To rename a category, double-click a category name and enter a
+new name in the newly appearing box.
+</p>
+
+<p>
+There are a few organizational options for categories.
+</p>
+
+<ul>
+    <li>To change the theme color, right-click the category name and select
+        "Settings". You can change the theme color in the dialog.
+    <li>To <i>fold</i> a category (compact all events to a single lane),
+        right-click the category name and select "Fold". You can unfold a
+        category by clicking <code>▶</code> on the right side of the name, or
+        selecting "Unfold" in the same popup menu.
+    <li>To reorder categories, drag the name between the categories that you'd
+        like to put it between.
+</ul>
