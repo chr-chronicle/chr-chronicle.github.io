@@ -37,16 +37,66 @@ There are a few ways to create an event:
 
 <h2>Basic Event Settings</h2>
 
+<p>
+Like a chart, basic event settings are the minimum information required for an
+event. After entering them during creation, you can also update them in various
+ways. See the "Updating and Removing Events" section below for more details.
+Below are the fields that you should provide.
+</p>
+
 <img src="figures/events-basic_settings.png" width=100%>
 
-<p>TODO: basic information for events - title, subtitle, category, start/end date</p>
-<p>TODO: negative year = astronomical unit (2 BC = -1 year)
+<ul>
+    <li><b>Title</b>: The title and (optional) subtitle of the event. If there
+        is no subtitle, the event category will be displayed by default in
+        place of the subtitle.
+    <li><b>Category</b>: The event category. You can choose a category in the
+        menu, or create one by clicking <code>🖊︎</code> and manually entering
+        the category name.
+    <li><b>Start/End Date</b>: The start/end date of the event. "Unfinished"
+        means infinite past/future.
+</ul>
+
+<p>
+Note that negative years count BC (Before Christ) in the <a href="https://en.wikipedia.org/wiki/Astronomical_year_numbering" target="_blank">astronomical year
+numbering</a> scheme, where "BC n" corresponds to "Year -(n-1)".
+For example, "BC 1" is "Year 0". The years between -32766 and 32767 are fully
+supported; outside this range, the current Chronical may exhibit some dysfunctions.
+</p>
 
 <h2>Advanced Event Settings</h2>
 
+<p>
+Advanced event settings are optional details for events. Like a chart, advanced
+and basic settings can be toggled by clicking "Advanced" and "Basic" at the
+bottom right. Below are the settings that you can tune.
+</p>
+
 <img src="figures/events-adv_settings.png" width=100%>
 
-<p>TODO: advanced information</p>
+<ul>
+    <li><b>Times (hour/minute/second) of Start/End Dates</b>: The same rule as
+        the chart start/end times also applies here. See the <a href="./chart.html">Advanced Chart Settings</a>
+        section for details.
+    <li><b>Event Options</b>:
+    <ul>
+        <li><b>"Approximate start/end date"</b>: Check this if you're unsure of
+            the start/end date.
+
+        <li><b>"Untracked before start date"</b>: Check this if the event was
+            untracked before the start date; in other words, it could have been
+            continued before the start date.
+
+        <li><b>"Untracked after end date"</b>: Check this if the event is
+            untracked after the end date; in other words, it could continue
+            after the end date (but the chart won't track the event anymore).
+
+        <li><b>"Circumstantial event"</b>: Check this if the event is 
+            <i>indirectly</i> related to the subject ("circumstantial"), such as
+            family matters. Note that this event still belongs to the same
+            category.
+    </ul>
+</ul>
 
 <h2>Updating and Removing Events</h2>
 
