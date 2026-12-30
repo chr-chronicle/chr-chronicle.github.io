@@ -49,12 +49,56 @@ they were exceptionally named as such.
 
 <h2>Writing Notes</h2>
 
-<p>TODO: "pen" button - edit, "check" - confirm, "x" - cancel.</p>
-<p>TODO: markdown format. link/photo - ok. can assume it as a normal text file</p>
+<p>
+To edit a note, click <code>🖊︎</code> at the corner of a note. You can commit
+your change by clicking <code>✓</code> or discard it by clicking
+<code>✕</code>. By default, all changes are auto-committed when you unselect
+the event or select another one.
+</p>
 
-<h2>Adding Attachments</h2>
+<p>
+Notes are formatted in Markdown, and <i>Markdown links and images
+<b>don't</b> have to be attached to the chart</i>. If you're not familiar
+with Markdown, normal text notes are also perfectly fine.
+</p>
 
-<p>TODO: four types of attachments: local file, local folder, embedded data ("Embedded Data" page), weblink</p>
-<p>TODO: adding attachments (multiple - ok)</p>
-<p>TODO: removing attachments - "trash bin" icon</p>
-<p>TODO: reordering attachments - "setting" and dragging</p>
+<h2>Adding and Managing Attachments</h2>
+
+<p>
+<b>Attachments</b> are files or folders attached to <i>notes</i>, not
+<i>events</i>; it is notes that are attached to events (attachment → note →
+event). A single note can also have multiple attachments.
+</p>
+
+<div style="display:flex;">
+    <table style="text-align:center;">
+        <tr>
+            <td><img src="figures/notes-attachment_popup.png" width=100%></td>
+            <td><img src="figures/notes-attachment_delete.png" width=100%></td>
+        </tr>
+        <tr>
+            <td><small>Creating attachment</small></td>
+            <td><small>Deleting attachment</small></td>
+        </tr>
+    </table>
+</div>
+
+<p>
+You can add attachments to a note by clicking <code>📎 Attach</code> in the corner. There are
+three kinds of attachments you can make in the pop-up menu.
+</p>
+
+<ul>
+    <li><b>Local attachment</b>: from your computer under the chart’s folder.
+        ("Attach File" and "Attach Folder")
+    <li><b>Embedded attachment</b>: from embedded data in the chart. ("Attach
+        Embedded Data") 
+    <li><b>Web attachment</b>: from the web. ("Attach Weblink")
+</ul>
+
+<p>
+After creating them, you can click <code>🗑︎</code> in the corner to delete.
+You can also add (<code>+</code>), delete (<code>-</code>), or reorder
+(drag-and-drop) attachments in <code>⚙︎</code> next to the
+note's title. About embedded data, see <a href="./embedded.html">here</a>.
+</p>
