@@ -93,6 +93,14 @@
                 }
                 .tab[aria-selected="true"] { color: var(--fg); border-bottom-color: var(--accent); }
                 .tabpanel { color: var(--muted); }
+
+                .flex-container {
+                  display: flex;
+                  align-items: center;
+                  gap: 20px;
+                }
+
+                h2 { margin-top: 1em; }
                 `
                 frame.contentWindow.document.head.appendChild(style);
 
