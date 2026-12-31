@@ -78,9 +78,28 @@ attaching local attachments. Click <code>📎 Attach</code> → "Attach Embedded
 Data" and select the embedded data that you wish to attach.
 </p>
 
-<p style="margin-top: 1.5em">
+<p>
 A general recommendation on embedded data: embedded data is meant for essential
 attachments that should be tagged to the chart. Embedding too much data (such
 as embedding the entire holiday album) would dramatically increase the chart
 size, making it hard to back up or share. Instead, put them in the chart's
 folder and attach them as local attachments.
+</p>
+
+<h2>Referencing Embedded Data in Notes</h2>
+
+<p>
+Aside from attaching it, you can also reference it in a Markdown note by its
+path. The path is similar to a relative file system path, <b>except it doesn’t
+start with "<code>./</code>".</b> If you're a Windows user, replace backslashes
+(<code>\</code>) with forward slashes (<code>/</code>).
+</p>
+
+<img src="figures/embedded-reference.png" width=100%>
+
+<p>
+For example, in the above figure, the path for the embedded data "sample.jpg"
+is <code>sample.jpg</code>, and that of "file4" is <code>dir2/file4</code>. In
+Markdown, <code>![](sample.jpg)</code> will display "sample.jpg" in
+the note.
+</p>
