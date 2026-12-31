@@ -17,9 +17,70 @@
 
 <h2>Managing Embedded Data</h2>
 
-<p>TODO: adding, removing, renaming, reorganizing, extracting</p>
+<div style="display:flex;">
+    <table style="text-align:center;">
+        <tr>
+            <td><img src="figures/embedded-buttons.png" width=100%></td>
+            <td><img src="figures/embedded-reorganize.png" width=100%></td>
+        </tr>
+        <tr>
+            <td><small>Dialog buttons</small></td>
+            <td><small>Reorganizing data (drag-and-drop)</small></td>
+        </tr>
+    </table>
+</div>
+
+<p>
+You can manage embedded data in "Edit" → "Manage" → "Embedded Data". In the
+dialog, you can find the buttons to add, remove, or update embedded data.
+</p>
+
+<ul>
+    <li><b><code>📁</code></b>: create a folder. It may help you organize
+        embedded data when it increases.
+    <li><b><code>+</code></b>: add embedded data. Unlike attachments, the files
+        don't have to be in the chart's folder.
+	<li><b><code>-</code></b>: remove selected embedded data.
+	<li><b><code>🖊︎</code></b>: rename selected embedded data.
+	<li><b><code>⤓</code></b>: extract  selected embedded data to the computer.
+</ul>
+
+<p>
+You can also drag-and-drop embedded data to a folder. If the drop destination
+is not a folder, the dragged item is moved to a folder that contains that
+destination.
+</p>
+
+<p>
+Note that, once you click "OK", the action is <i>not undoable</i>. To reset
+embedded data to the initial state (e.g., to revive removed embedded data or to
+un-rename embedded data), you should reload the chart.
+</p>
 
 <h2>Attaching Embedded Data</h2>
 
-<p>TODO: "attach" pop-up - "Attach Embedded Data"</p>
-<p>TODO: select embedded data in the dialog</p>
+<div style="display:flex;">
+    <table style="text-align:center;">
+        <tr>
+            <td><img src="figures/embedded-attach.png" width=100%></td>
+            <td><img src="figures/embedded-attach_select.png" width=100%></td>
+        </tr>
+        <tr>
+            <td><small>Attaching embedded data</small></td>
+            <td><small>Selecting embedded data</small></td>
+        </tr>
+    </table>
+</div>
+
+<p>
+Once you have added embedded data, attaching it to a note is very similar to
+attaching local attachments. Click <code>📎 Attach</code> → "Attach Embedded
+Data" and select the embedded data that you wish to attach.
+</p>
+
+<p style="margin-top: 1.5em">
+A general recommendation on embedded data: embedded data is meant for essential
+attachments that should be tagged to the chart. Embedding too much data (such
+as embedding the entire holiday album) would dramatically increase the chart
+size, making it hard to back up or share. Instead, put them in the chart's
+folder and attach them as local attachments.
