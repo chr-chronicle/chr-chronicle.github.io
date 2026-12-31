@@ -133,6 +133,12 @@
                 frame.style.height = 0;
                 frame.style.height = frame.contentWindow.document.body.scrollHeight + 'px';
             }
+
+            const urlParams = new URLSearchParams(window.location.search);
+            const targetPage = urlParams.get('page');
+            if (targetPage != null) {
+                frame.src = "./docs/" + targetPage + ".html"
+            }
         </script>
         <script src="./assets/main.js"></script>
     </body>
