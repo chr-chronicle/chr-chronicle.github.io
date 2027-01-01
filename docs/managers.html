@@ -1,27 +1,93 @@
-<div style="display:flex; align-items:center;">
-    <div style="margin-left:1em; margin-right:2em;">
-        <img src="figures/managers-example.png" style="max-width:400px;">
-    </div>
-    <div>
-        <h1 style="line-height:1.2em;">Event Manager <span style="font-weight:normal;">and</span><br>Note Manager</h1>
-        <p>
-        <b>Event and note managers</b> show all events and notes on the chart.
-        Sometimes, it's easier to manage them outside the timeline
-        if the time range has become too vast or there are so many
-        events/notes that you can't find them in the timeline. In such
-        cases, use managers to manage events/notes.
-        </p>
-    </div>
-</div>
+<h1>Event Manager <span style="font-weight:normal;">and</span> Note Manager</h1>
+
+<p>
+<b>Event and note managers</b> show all events and notes on the chart.
+Sometimes, it's easier to manage them outside the timeline
+if the time range has become too vast or there are so many
+events/notes that you can't find them in the timeline. In such
+cases, use managers to manage events/notes.
+</p>
 
 <h2>Event Manager</h2>
 
-<p>TODO: table columns</p>
-<p>TODO: buttons</p>
-<p>TODO: add existing events check box</p>
+<img src="figures/managers-event.png" width="100%">
+
+The event manager shows all events in the chart. Select an event to show its
+notes in the event view on the right, or sort the events by clicking the table
+headers. Below is the summary of the columns:
+
+<ul>
+    <li><b>ID</b>: Internal event ID. You don't need to care
+        about this unless you're looking up an event by ID.
+	<li><b>Category</b>: The event category. See <a href="../docs.html?page=events" target="_blank">here</a> 
+        for event categories.
+    <li><b>Title</b>: The event title. Hover the mouse cursor over the cells to
+        see omitted parts.
+	<li><b>Start/End Date</b>: The event start/end dates.
+</ul>
+
+Below is the summary of the buttons:
+
+<ul>
+    <li><code><b>+</b></code>: Add an event. This will bring up the event
+        creation dialog.
+	<li><code><b>⚙︎</b></code>: Update the selected event's details.
+	<li><code><b>-</b></code>: Delete selected event.
+</ul>
+
+<p>
+By default, only the notes of the new events are editable. Check "Edit existing
+events" to edit the existing notes, but <i>keep in mind that the changes to them
+are applied even if you click "Cancel"</i>. 
+</p>
 
 <h2>Note Manager</h2>
 
-<p>TODO: table columns</p>
-<p>TODO: buttons</p>
-<p>TODO: add existing notes check box</p>
+<img src="figures/managers-notes.png" width="100%">
+
+<p>
+The note manager shows all notes in the chart. Here, you can affix a note to
+multiple events if you wish (for example, to give a reference to
+later events). The first event which a note is affixed to is considered the
+<i>owner</i>, and the note can be edited only through it; the others only
+reference it read-only. 
+</p>
+
+<p>
+As in the event manager, you can select a note to show its contents on the
+right and sort the notes by clicking the table headers. Below is the summary of
+the columns:
+</p>
+
+<ul>
+    <li><b>ID</b>: Internal note ID. Again, you don't need to care about it
+        unless you're looking up a note by ID.
+    <li><b>Title</b>: The note title. Hover the mouse cursor over the cells to
+        see omitted parts.
+    <li><b>Create Date</b>: The note create date. Auto-tagged when a note is
+        created with an event.
+    <li><b>Owner</b>: The first event that the note is affixed to. See the
+        above for more details about note owners.
+    <li><b>Affixed to...</b>: Other events that the note is affixed to. They
+        referenced the note as read-only.
+</ul>
+
+<p>
+Below is the summary of the buttons:
+</p>
+
+<ul>
+    <li><code><b>+</b></code>: Add a note. This will create an untitled note
+        not affixed to any event.
+    <li><code><b>📌</b></code>: Affix selected note. In the upcoming dialog,
+        choose an event to affix this note to.
+	<li><code><b>⚙︎</b></code>: Update the selected note's details. (e.g., title
+        or attachments)
+	<li><code><b>-</b></code>: Delete selected note.
+</ul>
+
+<p>
+Similar to events in the event manager, only new notes are editable. Check
+"Edit existing notes" to edit existing notes, but again, the changes to
+existing notes are applied even if you click "Cancel".
+</p>

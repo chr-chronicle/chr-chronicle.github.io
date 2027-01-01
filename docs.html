@@ -136,7 +136,7 @@
 
             const urlParams = new URLSearchParams(window.location.search);
             const targetPage = urlParams.get('page');
-            if (targetPage != null) {
+            if (targetPage != null && targetPage.match(/^[a-z0-9_]+$/i)) {
                 frame.src = "./docs/" + targetPage + ".html"
             }
         </script>
